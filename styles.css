@@ -11,8 +11,9 @@ img {
 }
 
 img:hover{
-    transform: scalex(2) scaley(2);
+    transform: scalex(1.2) scaley(1.2);
+    rotate(10deg);
 
-    box-shadow: 0 0 20px blue;
+    box-shadow: 0 0 20px rgb(246, 221, 222);
 }
 
